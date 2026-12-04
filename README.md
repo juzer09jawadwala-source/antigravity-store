@@ -116,3 +116,33 @@ This project is [MIT](LICENSE) licensed.
 <div align="center">
   <sub>Built with ❤️ by the Antigravity Team.</sub>
 </div>
+
+---
+
+## Component Demonstrations
+
+Key UI components and modules included in this repository:
+
+- `components/FloatingBuyBar.tsx`
+- `components/Footer.tsx`
+- `components/Header.tsx`
+- `components/HeroSection.tsx`
+- `components/LiveStockTicker.tsx`
+- `components/SiriAssistant.tsx`
+- `components/sections/AccessoriesSection.tsx`
+- `components/sections/AiMatchmaker.tsx`
+
+**Usage Example:**
+```tsx
+// Import and mount any component from its module path, e.g.:
+import Component from "./components/FloatingBuyBar";
+
+export function Demo() {
+  return <Component />;
+}
+```
+> Run the local dev server (`Installation` above) to explore all interactive component states in the browser.
+
+## Development Roadmap
+
+Planned features and open-source milestones are tracked in [ROADMAP.md](./ROADMAP.md).
